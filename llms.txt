@@ -1,0 +1,30 @@
+# SOBEER — průvodce nealko pivní scénou v Česku
+
+> Nezávislá iniciativa, která mapuje podniky beroucí nealkoholické pivo jako kvalitní řemeslný produkt, ne jako nutné zlo. U každého podniku uvádíme konkrétní piva, způsob podávání, adresu, otevírací dobu a souřadnice. Začali jsme v Praze, nejnovější přírůstek je Brno, dál máme podniky ve Středočeském kraji. Projekt vede Filip Kubus pod značkou Neudopsym. Web nic neprodává, databázi rozšiřujeme z tipů od návštěvníků.
+
+Hlavní stránka je jednostránková — odkazy v první sekci vedou na její části.
+Anglická verze je samostatná stránka se stejnou strukturou.
+
+## Klíčové sekce
+
+- [Podniky](https://sobeer.cz/#bary): filtrovatelný seznam všech podniků s mapou — u každého konkrétní nealkoholická piva, zda jsou čepovaná nebo lahvová, adresa, otevírací doba a odkaz do Map Google. Filtruje se podle města, lokality, typu podniku, způsobu podávání, kategorie piva a zahrádky
+- [Časté dotazy](https://sobeer.cz/#faq): 22 otázek — jak se nealkoholické pivo vyrábí, kolik alkoholu obsahuje, jestli se smí pít za volantem a v těhotenství, co znamená craftové nealko a podle čeho podniky do průvodce vybíráme
+- [O projektu](https://sobeer.cz/#o-nas): kdo za SOBEERem stojí, proč vznikl a jak se databáze rozšiřuje
+- [Kontakt](https://sobeer.cz/#kontakt): kontaktní formulář a odkaz na Google formulář, kterým se posílají tipy na nové podniky
+
+## Jak podniky vybíráme
+
+- Do průvodce patří podnik, který má nealkoholické pivo od malého nezávislého pivovaru, nebo ho čepuje z pípy
+- Čepovaný Birell stačí, protože čepovaná a vychlazená nula je jiná liga než teplá lahev
+- Podnik, jehož jediné nealko je lahvový Birell, do průvodce nepatří — má ho skoro každá hospoda a jako důvod někam jít to neobstojí
+- U podniků s rotující nabídkou uvádíme „Podle aktuální nabídky" místo konkrétního piva, protože název, který platí jeden týden, je nepřesnější než poctivé přiznání, že se to střídá
+
+## Anglická verze
+
+- [SOBEER in English](https://sobeer.cz/en/): celý průvodce v angličtině včetně popisů všech podniků
+- [Venues](https://sobeer.cz/en/#bary): the filterable list of venues with the map
+- [FAQ](https://sobeer.cz/en/#faq): the same 22 questions in English
+
+## Optional
+
+- [bars.js](https://sobeer.cz/bars.js): zdrojová data všech podniků v JavaScriptu — název, město, lokalita, typ, způsob podávání, zahrádka, jídlo, kategorie piva, seznam konkrétních piv, otevírací doba, adresa, popis česky i anglicky a souřadnice. Stejná data, jaká vykresluje web
