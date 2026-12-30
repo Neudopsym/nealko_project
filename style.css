@@ -158,7 +158,7 @@ nav ul a:hover{color:var(--amber)}
 .legal-back{display:inline-block;margin-top:3rem;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--amber);cursor:pointer;font-family:'DM Sans',sans-serif}
 footer{background:rgba(0,0,0,0.2);border-top:1px solid var(--amber-dim);padding:3rem 4rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem}
 .footer-logo-text{font-family:'DM Serif Display',serif;font-size:1.3rem;letter-spacing:0.1em;color:var(--cream)}
-.footer-links{list-style:none;display:flex;gap:2rem;flex-wrap:wrap}
+.footer-links{list-style:none;display:flex;gap:2rem;flex-wrap:wrap;align-items:center}
 .footer-links a{text-decoration:none;font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--cream-dim);transition:color 0.3s;cursor:pointer;font-family:'DM Sans',sans-serif}
 .footer-links a:hover{color:var(--amber)}
 .footer-copy{font-size:0.66rem;color:rgba(243,239,232,0.22);font-family:'DM Sans',sans-serif}
@@ -183,8 +183,11 @@ footer{background:rgba(0,0,0,0.2);border-top:1px solid var(--amber-dim);padding:
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 /* odkazy na sociální sítě pod sekcí O projektu */
-.social-intro{margin-top:2rem}
-.social-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
-.social-btn{display:inline-flex;align-items:center;gap:0.7rem;padding:0.75rem 1.6rem;border:1px solid var(--amber-dim);color:var(--cream-muted);text-decoration:none;font-size:0.66rem;letter-spacing:0.22em;text-transform:uppercase;font-family:'DM Sans',sans-serif;transition:all 0.3s}
+.social-intro{margin-top:2.2rem;line-height:1.9}
+.social-row{display:flex;gap:1rem;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:1.8rem}
+.social-btn{display:inline-flex;align-items:center;gap:0.65rem;padding:0.7rem 1.5rem;border:1px solid var(--amber-dim);border-radius:999px;color:var(--cream-muted);text-decoration:none;font-size:0.72rem;letter-spacing:0.3em;text-transform:uppercase;font-family:'DM Sans',sans-serif;line-height:1;transition:all 0.3s}
 .social-btn:hover{border-color:var(--amber);color:var(--amber)}
-.social-btn img{width:20px;height:20px;display:block;flex:0 0 auto}
+.social-btn img{width:22px;height:22px;display:block;flex:0 0 auto;border-radius:5px}
+.footer-links .footer-social{display:inline-flex;align-items:center;opacity:0.7;transition:opacity 0.3s}
+.footer-links .footer-social:hover{opacity:1}
+.footer-links .footer-social img{width:18px;height:18px;display:block}
