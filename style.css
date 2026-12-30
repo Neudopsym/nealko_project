@@ -181,3 +181,10 @@ footer{background:rgba(0,0,0,0.2);border-top:1px solid var(--amber-dim);padding:
   }
 @media(max-width:560px){.filters{grid-template-columns:1fr}.pills{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* odkazy na sociální sítě pod sekcí O projektu */
+.social-intro{margin-top:2rem}
+.social-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.social-btn{display:inline-flex;align-items:center;gap:0.7rem;padding:0.75rem 1.6rem;border:1px solid var(--amber-dim);color:var(--cream-muted);text-decoration:none;font-size:0.66rem;letter-spacing:0.22em;text-transform:uppercase;font-family:'DM Sans',sans-serif;transition:all 0.3s}
+.social-btn:hover{border-color:var(--amber);color:var(--amber)}
+.social-btn img{width:20px;height:20px;display:block;flex:0 0 auto}
